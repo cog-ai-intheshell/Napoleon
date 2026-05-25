@@ -7,3 +7,5 @@ coverage
 .env.*.local
 tsconfig.tsbuildinfo
 *.log
+.vercel
+.DS_Store
