@@ -4,6 +4,14 @@ Prototype full-stack d'un simulateur de bataille IA inspire de Project Napoleon.
 
 L'application affiche un champ de bataille 3D isometrique dans le navigateur. Quatre factions sont commandees par des strateges LLM simules, et chaque armee est composee de mini-agents autonomes qui bougent, attaquent et meurent en temps reel.
 
+## Deploiement
+
+Application en ligne : [https://napoleon-pi.vercel.app](https://napoleon-pi.vercel.app)
+
+## Capture
+
+![Capture de la simulation Napoleon](docs/simulation-screenshot.png)
+
 ## Lancer l'application
 
 Depuis la racine du projet :
